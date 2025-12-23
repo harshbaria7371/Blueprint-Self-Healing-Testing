@@ -1,0 +1,3 @@
+Aim for this project:
+I observed the pain point for any traditional Selenium automation project is that the hardcoded locator.
+In an enterprise system, if an ID changes, the test dies. In a self-healing system, we store a Locator Profile (a collection of attributes) instead of just one string.
